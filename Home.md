@@ -5,11 +5,9 @@ Usar los conocimientos sobre _microcontroladores_, _Freertos_ y _Python_ para de
 ## Desarrollo
 Para poder alcanzar todos estos objetivos que completarían el reto del reproductor, realizamos este proyecto en varias tareas que abarcarán cada uno de los objetivos a continuación la descripción de cada uno
 ### Pantalla OLED
-Para esta parte se utilizaron las librerías **"insertar librerías"** para poder utilizar los comandos que hicieran funcionar a la OLED
+Para esta parte se utilizaron las librerías **"insertar librerías"** para poder utilizar los comandos que hicieran funcionar a la OLED, [Insertar como se hizo lo de la OLED]
 
-[INSERTAR IMAGEN]
-
-[Imagen de como se ve un código interpretado por la OLED]
+![image](https://user-images.githubusercontent.com/88802298/174123461-e6489915-dccf-416c-9122-e7ede002e374.png)
 
 Posterior a hacer el código "individual" este se unió al código principal de la interfaz para que pudiera poner el nombre del artista, de la canción y del álbum
 
@@ -30,7 +28,7 @@ Finalmente era necesario un teclado que nos permitiera controlar el funcionamien
 Finalmente este código se implemento en el de la interfaz del reproductor para que dependiendo de la tecla que se pulsará, el reproductor ejecutará una función diferente, ya sea _next, back, select o pause_
 obtuvimos el siguiente resultado:
 
-[Insertar código y la imagen?? o que se pondría?']
+![image](https://user-images.githubusercontent.com/88802298/174124910-b404cec3-7716-4946-be96-e9c5ae2faa76.png)
 
 ## Resultados
 Finalmente, una vez que amalgamamos los diferentes procesos del desarrollo tenemos listo nuestro Reproductor mp3 a continuación un video de la ejecución y presentación completa del proyecto  
