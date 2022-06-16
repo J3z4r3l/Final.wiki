@@ -29,7 +29,9 @@ obtuvimos el siguiente resultado:
 ![image](https://user-images.githubusercontent.com/88802298/174124910-b404cec3-7716-4946-be96-e9c5ae2faa76.png)
 
 ## Resultados
-Finalmente, una vez que amalgamamos los diferentes procesos del desarrollo tenemos listo nuestro Reproductor mp3 a continuación un video de la ejecución y presentación completa del proyecto  
+Finalmente, una vez que amalgamamos los diferentes procesos del desarrollo tenemos listo nuestro Reproductor mp3 a continuación un video de la ejecución y presentación completa del proyecto 
+![image](https://user-images.githubusercontent.com/88802298/174137555-868efa10-0c40-4595-8b01-a2376935f061.png)
+
 [Aquí va el link del video] 
 ## Conclusión 
 Jeza: Fue un proyecto demandante y una razón de esto es el uso de las librerías, ya que algunas ejecutaban las funciones correctamente en la raspberry o funcionaban bastante diferente que en Windows haciendo indispensable que se programara en la raspberry para poder correctamente los códigos
