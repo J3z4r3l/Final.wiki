@@ -7,12 +7,11 @@ Para poder alcanzar todos estos objetivos que completarían el reto del reproduc
 ### Pantalla OLED
 Para esta parte se utilizaron las librerías **"insertar librerías"** para poder utilizar los comandos que hicieran funcionar a la OLED, [Insertar como se hizo lo de la OLED]
 
-![image](https://user-images.githubusercontent.com/88802298/174123461-e6489915-dccf-416c-9122-e7ede002e374.png)
+![image](https://user-images.githubusercontent.com/88802298/174125906-251de88e-b6ed-4cdb-b5eb-141bdb5d4c01.png)
 
 Posterior a hacer el código "individual" este se unió al código principal de la interfaz para que pudiera poner el nombre del artista, de la canción y del álbum
 
-[INSERTAR IMAGEN DE LA OLED FINAL]
-
+![image](https://user-images.githubusercontent.com/88802298/174127436-c4014f96-403e-475d-9a8f-657186850873.png)
 ### Código para la interfaz del reproductor
 Para que nuestro reproductor estuviera completo se creo una interfaz con el lenguaje _PYTHON_ que nos permitió usar _PYGAME, QTDesigner, PyQt5_ con la que pudimos crear la siguiente interfaz
 
@@ -21,8 +20,7 @@ Para que nuestro reproductor estuviera completo se creo una interfaz con el leng
 Ahora lo siguiente era añadirle funciones a nuestra interfaz para que realizara el salto de canción, retroceso o pausa, por lo que había que trabajar con archivos MP3 previamente descargados (100 archivos)
 para poder manejar mejor estos archivos (Canciones) se utilizó la librería _VLC_ lo que facilito bastante el trabajo dándonos el siguiente resultado:
 
-[Insertar Imagen del Reproductor MP3 Final]
-
+![image](https://user-images.githubusercontent.com/88802298/174127681-7efb3604-08bd-4dfe-8735-3f7a5ab7a312.png)
 ### Teclado Matricial
 Finalmente era necesario un teclado que nos permitiera controlar el funcionamiento de nuestro reproductor, para eso usamos nuestros conocimientos en interrupciones (Microcontroladores), esto empleado con Freertos que nos ayudo para emplear tareas, con esto pudimos interpretar las señales de un teclado matricial y darles un nombre como "A", "B" ... etc, (esto se trabajo en un sketch de Arduino aunque se uso lenguaje c)
 Finalmente este código se implemento en el de la interfaz del reproductor para que dependiendo de la tecla que se pulsará, el reproductor ejecutará una función diferente, ya sea _next, back, select o pause_
