@@ -3,24 +3,35 @@
 ## Objetivo 
 Usar los conocimientos sobre _microcontroladores_, _Freertos_ y _Python_ para desarrollar, diseñar e implementar un reproductor de música que será controlado a traves de un _teclado matricial_ (Para saltar o regresar a la canción), tendrá una interfaz grafica que se verá desde la _Raspberry_ y mostrará el álbum, artista y nombre de la canción en la pantalla _OLED_
 ## Desarrollo
-Para poder alcanzar todos estos objetivos que completarían el reto del reproductor, realizamos este proyecto en varias tareas que abarcarían cada uno de los objetivos a continuación la descripción de ca
+Para poder alcanzar todos estos objetivos que completarían el reto del reproductor, realizamos este proyecto en varias tareas que abarcarán cada uno de los objetivos a continuación la descripción de cada uno
 ### Pantalla OLED
 Para esta parte se utilizaron las librerías **"insertar librerías"** para poder utilizar los comandos que hicieran funcionar a la OLED
+
 [INSERTAR IMAGEN]
+
 [Imagen de como se ve un código interpretado por la OLED]
+
 Posterior a hacer el código "individual" este se unió al código principal de la interfaz para que pudiera poner el nombre del artista, de la canción y del álbum
+
 [INSERTAR IMAGEN DE LA OLED FINAL]
+
 ### Código para la interfaz del reproductor
 Para que nuestro reproductor estuviera completo se creo una interfaz con el lenguaje _PYTHON_ que nos permitió usar _PYGAME, QTDesigner, PyQt5_ con la que pudimos crear la siguiente interfaz
+
 [Insertar Imagen del QTDesigner]
+
 Ahora lo siguiente era añadirle funciones a nuestra interfaz para que realizara el salto de canción, retroceso o pausa, por lo que había que trabajar con archivos MP3 previamente descargados (100 archivos)
 para poder manejar mejor estos archivos (Canciones) se utilizó la librería _VLC_ lo que facilito bastante el trabajo dándonos el siguiente resultado:
+
 [Insertar Imagen del Reproductor MP3 Final]
+
 ### Teclado Matricial
 Finalmente era necesario un teclado que nos permitiera controlar el funcionamiento de nuestro reproductor, para eso usamos nuestros conocimientos en interrupciones (Microcontroladores), esto empleado con Freertos que nos ayudo para emplear tareas, con esto pudimos interpretar las señales de un teclado matricial y darles un nombre como "A", "B" ... etc, (esto se trabajo en un sketch de Arduino aunque se uso lenguaje c)
 Finalmente este código se implemento en el de la interfaz del reproductor para que dependiendo de la tecla que se pulsará, el reproductor ejecutará una función diferente, ya sea _next, back, select o pause_
 obtuvimos el siguiente resultado:
+
 [Insertar código y la imagen?? o que se pondría?']
+
 ## Resultados
 Finalmente, una vez que amalgamamos los diferentes procesos del desarrollo tenemos listo nuestro Reproductor mp3 a continuación un video de la ejecución y presentación completa del proyecto  
 [Aquí va el link del video] 
